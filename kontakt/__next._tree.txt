@@ -1,0 +1,2 @@
+:HL["/propozice-eurokov-next/_next/static/chunks/14r6c8_9__av7.css","style"]
+0:{"tree":{"name":"","param":null,"prefetchHints":16,"slots":{"children":{"name":"kontakt","param":null,"prefetchHints":0,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":0,"slots":null}}}}},"staleTime":300,"buildId":"J2JU3B1_v5j8rrWdJpLMn"}

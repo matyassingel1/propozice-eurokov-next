@@ -1,0 +1,5 @@
+1:"$Sreact.fragment"
+2:I[41517,["/propozice-eurokov-next/_next/static/chunks/1784kvkin~nwk.js"],"ViewportBoundary"]
+3:I[41517,["/propozice-eurokov-next/_next/static/chunks/1784kvkin~nwk.js"],"MetadataBoundary"]
+4:"$Sreact.suspense"
+0:{"rsc":["$","$1","h",{"children":[["$","meta",null,{"name":"robots","content":"noindex"}],["$","$L2",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L3",null,{"children":["$","$4",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"EUROKOV, s.r.o. — Přesné CNC obrábění, Kunštát od 1993"}],["$","meta","1",{"name":"description","content":"EUROKOV (IČO 49454234) — strojní obrábění rotačních dílů z oceli, nerezu, hliníku a bronzu. CNC stroje TSUGAMI, NAKAMURA-TOME, MAZAK. 2 000 m² výrobní plochy, 50 pracovníků, ISO 9001. 45 % produkce do Německa."}]]}]}]}],null]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"J2JU3B1_v5j8rrWdJpLMn"}
